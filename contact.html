@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact - Radha Construction | Gwalior, MP</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=JetBrains+Mono:wght@400;700&family=Noto+Sans+Devanagari:wght@400;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+  <!-- ========== Structural Telemetry Bar ========== -->
+  <div class="telemetry">
+    <span>RADHA CONSTRUCTION [SYS_ID: RC-GWL-2025]</span>
+    <span>REQUEST LOG // SERVICE INTAKE</span>
+  </div>
+
+  <div class="container">
+
+    <!-- Navigation Unit -->
+    <nav>
+      <a href="index.html">HOME</a>
+      <a href="about.html">ABOUT</a>
+      <a href="services.html">SERVICES</a>
+      <a href="portfolio.html">PORTFOLIO</a>
+      <a href="contact.html" class="active">CONTACT</a>
+      
+      <!-- Language Toggle -->
+      <div class="lang-wrapper">
+        <button class="lang-switch-btn en" onclick="toggleLanguage()">English</button>
+        <button class="lang-switch-btn hi" onclick="toggleLanguage()">हिंदी</button>
+      </div>
+    </nav>
+
+    <!-- ========== SERVICE REQUEST ========== -->
+    <section class="contact-section">
+      <div class="section-heading" data-lang="en">SERVICE REQUEST</div>
+      <div class="section-heading hi-text" data-lang="hi">सेवा अनुरोध</div>
+      
+      <p data-lang="en" style="font-size: 1.1rem; margin: 2rem 0; line-height: 1.8; display: none;">
+        Field intake form: log details for transformer or pole service. Complete all 
+        required fields for deployment coordination.
+      </p>
+      <p data-lang="hi" style="font-size: 1.1rem; margin: 2rem 0; line-height: 1.8; display: none;">
+        फील्ड इनटेक फॉर्म: ट्रांसफॉर्मर या पोल सेवा के विवरण लॉग करें। तैनाती समन्वय के लिए 
+        सभी आवश्यक फ़ील्ड पूरा करें।
+      </p>
+
+      <!-- Intake Form -->
+      <section style="margin: 2rem 0; padding: 1.5rem; border: 3px solid var(--border-color);">
+        <form style="font-family: var(--font-mono); font-size: 0.9rem; line-height: 1.6;">
+          <div style="background: var(--bg-color); padding: 1.5rem; margin-bottom: 1rem; border: 1px solid var(--border-color);">
+            <label data-lang="en" style="display:none;">FULL NAME</label>
+            <label data-lang="hi" style="display:none;">पूरा नाम</label>
+            <input style="width:100%;background:transparent;font-family:var(--font-mono);font-size:1rem;text-transform:uppercase;color:var(--text-color);padding:0.5rem 0; border:none;" type="text" required>
+          </div>
+          <div style="background: var(--bg-color); padding: 1.5rem; margin-bottom: 1rem; border: 1px solid var(--border-color);">
+            <label data-lang="en" style="display:none;">PHONE NUMBER</label>
+            <label data-lang="hi" style="display:none;">फोन नंबर</label>
+            <input style="width:100%;background:transparent;font-family:var(--font-mono);font-size:1rem;text-transform:uppercase;color:var(--text-color);padding:0.5rem 0; border:none;" type="tel" required>
+          </div>
+          <div style="background: var(--bg-color); padding: 1.5rem; margin-bottom: 1rem; border: 1px solid var(--border-color);">
+            <label data-lang="en" style="display:none;">VILLAGE / TOWN</label>
+            <label data-lang="hi" style="display:none;">गांव / कस्बा</label>
+            <input style="width:100%;background:transparent;font-family:var(--font-mono);font-size:1rem;text-transform:uppercase;color:var(--text-color);padding:0.5rem 0; border:none;" type="text" required>
+          </div>
+          <div style="background: var(--bg-color); padding: 1.5rem; margin-bottom: 1rem; border: 1px solid var(--border-color);">
+            <label data-lang="en" style="display:none;">SERVICE TYPE</label>
+            <label data-lang="hi" style="display:none;">सेवा प्रकार</label>
+            <select style="width:100%;background:transparent;font-family:var(--font-mono);font-size:1rem;text-transform:uppercase;color:var(--text-color);padding:0.5rem 0; border:none;">
+              <option value="transformer-install">Transformer Installation / ट्रांसफॉर्मर स्थापना</option>
+              <option value="pole-work">Electric Pole Work / बिजली खंभा कार्य</option>
+              <option value="repair">Repair & Maintenance / मरम्मत और रखरखाव</option>
+              <option value="new-connection">New Connection / नया कनेक्शन</option>
+              <option value="govt-contract">Government Contract / सरकारी अनुबंध</option>
+            </select>
+          </div>
+          <div style="background: var(--bg-color); padding: 1.5rem; margin-bottom: 1rem; border: 1px solid var(--border-color);">
+            <label data-lang="en" style="display:none;">PREFERRED DATE</label>
+            <label data-lang="hi" style="display:none;">पसंदीदा तिथि</label>
+            <input style="width:100%;background:transparent;font-family:var(--font-mono);font-size:1rem;text-transform:uppercase;color:var(--text-color);padding:0.5rem 0; border:none;" type="date">
+          </div>
+          <div style="background: var(--bg-color); padding: 1.5rem; border: 1px solid var(--border-color);">
+            <label data-lang="en" style="display:none;">ADDITIONAL DETAILS</label>
+            <label data-lang="hi" style="display:none;">अतिरिक्त विवरण</label>
+            <textarea style="width:100%;background:transparent;font-family:var(--font-mono);font-size:1rem;text-transform:uppercase;color:var(--text-color);padding:0.5rem 0; border:none; min-height: 80px;" rows="3"></textarea>
+          </div>
+          <div style="margin-top: 2rem;">
+            <button type="button" onclick="sendToWhatsApp()" class="btn-cta" style="width:100%;padding:1rem;background:var(--text-color);color:var(--bg-color);border-color:var(--border-color);">SUBMIT VIA WHATSAPP</button>
+          </div>
+        </form>
+      </section>
+
+      <!-- Quick Contact Sidebar -->
+      <section style="margin: 2rem 0; padding: 1.5rem; border: 3px solid var(--border-color); background: var(--bg-alt);">
+        <div class="section-heading" data-lang="en">QUICK CONTACT</div>
+        <div class="section-heading hi-text" data-lang="hi">त्वरित संपर्क</div>
+        <div style="font-family: var(--font-mono); margin: 1rem 0; display: grid; gap: 1rem;">
+          <div><strong>PHONE:</strong> <a href="tel:+919893456789" style="color:var(--text-color);">+91 98934 56789</a></div>
+          <div><strong>WHATSAPP:</strong> <a href="https://wa.me/919893456789" style="color:var(--text-color);">Chat on WhatsApp</a></div>
+          <div><strong>LOCATION:</strong> Gwalior district, Madhya Pradesh</div>
+        </div>
+        <div style="margin-top: 2rem;">
+          <a href="index.html" class="btn-cta" style="background:var(--text-color);color:var(--bg-color);">RETURN HOME</a>
+        </div>
+      </section>
+    </section>
+
+  </div>
+
+  <!-- Language Script -->
+  <script src="js/lang.js"></script>
+
+  <!-- WhatsApp Integration -->
+  <script>
+    function sendToWhatsApp() {
+      const name = document.querySelector('input[type="text"]');
+      const phone = document.querySelector('input[type="tel"]');
+      const village = document.querySelectorAll('input[type="text"]')[1];
+      const service = document.querySelector('select');
+      const details = document.querySelector('textarea');
+      
+      if (!name.value || !phone.value || !village.value || !service.value) {
+        alert('कृपया सभी आवश्यक क्षेत्र भरें। / Please fill in all required fields.');
+        return;
+      }
+      
+      const message = `सेवा अनुरोध:\nनाम: ${name.value}\nफोन: ${phone.value}\nगांव: ${village.value}\nसेवा: ${service.value}\nविवरण: ${details ? details.value : ''}`;
+      window.location.href = `https://wa.me/919826379607?text=${encodeURIComponent(message)}`;
+    }
+  </script>
+
+</body>
+</html>

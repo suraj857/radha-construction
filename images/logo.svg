@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 100" width="540" height="100">
+  <!-- Abstract R Construction Mark -->
+  <g fill="#145A46">
+    <!-- Upper diagonal stroke -->
+    <path d="M15 45 L45 15 L75 45 L60 60 L45 45 L30 60 Z" />
+    <!-- Lower parallel stroke -->
+    <path d="M15 70 L45 40 L75 70 L60 85 L45 70 L30 85 Z" />
+  </g>
+  <!-- Logotype matching original font -->
+  <text x="95" y="68" font-family="'Inter', system-ui, -apple-system, sans-serif" font-size="44" font-weight="700" fill="#145A46" letter-spacing="-0.5px">Radha construction</text>
+</svg>

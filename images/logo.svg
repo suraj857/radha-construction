@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 100" width="540" height="100">
+  <!-- Geometric Icon matching logo mark -->
+  <g fill="#145A46">
+    <!-- Upper chevron stroke -->
+    <polygon points="15,45 45,15 75,45 60,60 45,45 30,60" />
+    <!-- Lower parallel chevron stroke -->
+    <polygon points="15,70 45,40 75,70 60,85 45,70 30,85" />
+  </g>
+  <!-- Text matching logo font -->
+  <text x="95" y="68" font-family="'Inter', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="44" font-weight="700" fill="#145A46" letter-spacing="-1">Radha construction</text>
+</svg>
